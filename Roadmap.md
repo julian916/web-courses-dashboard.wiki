@@ -10,6 +10,8 @@
 
 - Add filter by language feature | `**DONE**`
 
+- Add filters manager button
+
 - Show detail of the selected item
 
 - Improvements:
