@@ -1,14 +1,14 @@
-- Create base structure for ReactJs + Typescript project (with ESLint config) | **DONE**
+- Create base structure for ReactJs + Typescript project (with ESLint config) | `**DONE**`
 
-- Add get courses async request with mock data | **DONE**
+- Add get courses async request with mock data | `**DONE**`
 
-- Display courses list items | **DONE**
+- Display courses list items | `**DONE**`
 
-- Add filter by course name feature | **DONE**
+- Add filter by course name feature | `**DONE**`
 
-- Add filter by status feature | **DONE**
+- Add filter by status feature | `**DONE**`
 
-- Add filter by language feature | **DONE**
+- Add filter by language feature | `**DONE**`
 
 - Show detail of the selected item
 
