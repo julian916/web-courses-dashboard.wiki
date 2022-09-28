@@ -10,7 +10,7 @@
 
 - Add filter by language feature | `**DONE**`
 
-- Add filters manager button
+- Add filters manager button | `**DONE**`
 
 - Show detail of the selected item
 
