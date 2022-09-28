@@ -18,6 +18,7 @@
 1. Add empty course list state view, after filtering and not having results
 2. Add memoization for preventing re-rendering when not needed
 3. Fix build bundling
-4. Deploy to a live Demo
+4. Deploy to a live page Demo
+5. Handle a video preview for course detail screen
 
 
