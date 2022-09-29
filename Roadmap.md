@@ -12,7 +12,7 @@
 
 - Add filters manager button | `**DONE**`
 
-- Show detail of the selected item
+- Show detail of the selected item | `**DONE**`
 
 - Build bundling
 
