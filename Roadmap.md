@@ -14,11 +14,11 @@
 
 - Show detail of the selected item | `**DONE**`
 
-- Build bundling
+- Build bundling | `**DONE**`
 
 * Improvements:
 1. Add empty course list state view, after filtering and not having results
-2. Add memoization for preventing re-rendering when not needed
+2. Add memoization for preventing re-rendering when not needed | `**DONE**`
 4. Deploy to a live page Demo
 5. Handle a video preview for course detail screen
 
